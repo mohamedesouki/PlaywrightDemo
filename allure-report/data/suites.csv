@@ -1,0 +1,3 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","22356","Rahul practice @smoke","chromium","Sun Jun 07 11:36:02 EEST 2026","passed","Sun Jun 07 11:36:24 EEST 2026","","Practice.test.js","",""
+"","12993","test @smoke","chromium","Sun Jun 07 11:36:02 EEST 2026","passed","Sun Jun 07 11:36:15 EEST 2026","","special.test.js","",""
