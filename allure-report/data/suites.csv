@@ -1,3 +1,5 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
-"","22356","Rahul practice @smoke","chromium","Sun Jun 07 11:36:02 EEST 2026","passed","Sun Jun 07 11:36:24 EEST 2026","","Practice.test.js","",""
-"","12993","test @smoke","chromium","Sun Jun 07 11:36:02 EEST 2026","passed","Sun Jun 07 11:36:15 EEST 2026","","special.test.js","",""
+"","62830","Login to the portal with ID Typescript @local - 1234567890","chromium","2026-06-14","failed","2026-06-14","","LoginHajj.test.ts","",""
+"","74148","Login to the portal with Typescript @local","chromium","2026-06-15","passed","2026-06-15","","LoginHajj.test.ts","",""
+"","36838","Login to the portal with ID Typescript @local - 1545454654","chromium","2026-06-14","failed","2026-06-14","","LoginHajj.test.ts","",""
+"","65795","Login to the portal with ID Typescript @local - 9876543210","chromium","2026-06-14","failed","2026-06-14","","LoginHajj.test.ts","",""

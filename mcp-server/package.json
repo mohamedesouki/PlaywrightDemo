@@ -1,0 +1,14 @@
+{
+  "name": "workspace-mcp-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A simple local MCP server for the workspace",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "@playwright/mcp": "^0.0.76"
+  }
+}

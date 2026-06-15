@@ -1,0 +1,5 @@
+{
+    "chat.disableAIFeatures": false,
+    "github.copilot.chat.agent.autoFix": false,
+    "chat.permissions.default": "default"
+}

@@ -1,0 +1,10 @@
+{
+  "servers": {
+    "workspace-local": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["./mcp-server/server.js"],
+      "cwd": "${workspaceFolder}"
+    }
+  }
+}

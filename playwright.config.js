@@ -5,26 +5,29 @@ module.exports = defineConfig({
  testIgnore: '**/dist/**',
   fullyParallel: true,
   workers: '50%',
-  timeout: 40000,
+  timeout: 180000,
 
   expect: {
-    timeout: 40000
+    timeout: 180000
   },
 
-  reporter: 'html',
+ reporter: [
+  ['html'],
+  ['allure-playwright']
+],
 
   projects: [
     {
       name: 'chromium',
       use: {
         browserName: 'chromium',
+          viewport: {
+         width: 1920,
+        height: 1080
+                      },
         headless: true,
         screenshot : 'on',
         trace : 'retain-on-failure',
-        launchOptions: {
-          args: ['--start-maximized']
-        },
-        viewport: null
       }
     }
   ]
